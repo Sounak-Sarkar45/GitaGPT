@@ -1,0 +1,11 @@
+flask
+python-dotenv
+langchain
+langchain-community
+langchain-groq
+langchain-text-splitters
+langchain-core
+fastembed
+faiss-cpu
+pymupdf
+pypdf
