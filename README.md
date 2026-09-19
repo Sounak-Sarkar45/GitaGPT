@@ -1,4 +1,4 @@
-# GitaGPT — Flask RAG Chatbot
+# GitaGPT
 
 A conversational interface for the Bhagavad Gita powered by FAISS + FastEmbed + Groq.
 
